@@ -22,6 +22,7 @@ The logical view consists of the login and registration screens, create an item 
 ![image](https://user-images.githubusercontent.com/101630176/188805284-dfde37bd-a878-4c54-b4ca-a386a9990b2f.png)
 
 **Create Listing**
+
 ![Create listing](https://user-images.githubusercontent.com/101630176/188808337-9d6104fd-5493-4c5f-ba91-6b80be234914.png)
 
 ### Class Diagram
@@ -93,11 +94,11 @@ This is all done in communication with the Firebase database, in which the syste
 ![WhatsApp Image 2022-05-22 at 2 01 22 PM](https://user-images.githubusercontent.com/85756239/169717187-9958d365-18a5-436a-9988-a1bbf3abc1af.jpeg)
 
 **Registration**
-![Registration Sprint](https://user-images.githubusercontent.com/101630176/169791931-3f1b8644-c6c5-46ff-b83a-d1ebc14b0ffc.jpg)
+![image](https://user-images.githubusercontent.com/101630176/188814028-47181ecd-3398-4525-a33f-c83b35a18e8a.png)
 
 **Create listing**
-![create listing drawio](https://user-images.githubusercontent.com/85756239/169723859-4f9e77d4-5b6d-497d-a007-120367875fa0.png)
 
+![Create Listing drawio](https://user-images.githubusercontent.com/101630176/188817833-55fe8ddf-463d-4dab-b655-31cd010e214c.png)
 
 
 
