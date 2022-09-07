@@ -51,7 +51,7 @@ GiveALittle's components allow for the user to do functionalities included in ap
 * Describes the organization and wiring of the physical components in a system.
 * Drawn to help model implementation details and double-check that every aspect of the system's required functions is covered by planned development. 
     
-![Component Diagram](https://user-images.githubusercontent.com/101630176/169707568-cab9374e-4c7e-4248-bf5b-ad6b082ee973.jpg)
+![Component Diagram drawio](https://user-images.githubusercontent.com/101630176/188796732-77ea9e71-8045-4dde-a76a-9c04177071ff.png)
 
 
 
