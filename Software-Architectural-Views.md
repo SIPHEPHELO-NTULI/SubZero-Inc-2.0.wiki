@@ -15,15 +15,14 @@ The logical view consists of the login and registration screens, create an item 
 
 **Login**
 
-![login](https://user-images.githubusercontent.com/85756239/169689597-c8ae8295-f628-48fd-82ab-8fd35fcc6029.png)
+![image](https://user-images.githubusercontent.com/101630176/188803028-da32d1cc-518c-4b18-b256-9bd98c8166fd.png)
 
 **sign up**
 
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/85756239/169696125-7cdbccfc-9ed5-4ec1-9077-000e9b31c040.png)
+![image](https://user-images.githubusercontent.com/101630176/188805284-dfde37bd-a878-4c54-b4ca-a386a9990b2f.png)
 
 **Create Listing**
-
-![createlisting drawio](https://user-images.githubusercontent.com/85756239/169775769-d63b6756-fca3-4c38-9e60-83bf3a4d15df.png)
+![Create listing](https://user-images.githubusercontent.com/101630176/188808337-9d6104fd-5493-4c5f-ba91-6b80be234914.png)
 
 ### Class Diagram
 
@@ -32,8 +31,8 @@ The logical view consists of the login and registration screens, create an item 
 * Purpose: to show the static structure of classifiers in a system. 
 * Provides a basic notation for other structure diagrams prescribed by UML. 
      
-![Class Diagram drawio](https://user-images.githubusercontent.com/85756239/169808402-3c3323e2-9082-4e0f-8270-7651079c7178.png)
 
+![image](https://user-images.githubusercontent.com/101630176/188808717-e505c483-e248-4707-9553-4b5c3492c90c.png)
 
 
 
