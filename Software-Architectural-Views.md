@@ -1,8 +1,8 @@
 The attachments below contain the diagrams for the following views:
 
 # Logical View
-The logical view is concerned with the functionality provided to users and focuses on the decomposition of the system into a set of key abstractions, namely objects and classes. Swap Shop allows users to be able to create a profile (registration), in which they can use to login, create a listing as well as browse through available listings posted by other users and contact users who have listed an item they wish to swap, via a chat system. 
-The logical view consists of the login and registration screens, create a listing screen, screen to browse through available listings as well as the chat system screen.
+The logical view is concerned with the functionality provided to users and focuses on the decomposition of the system into a set of key abstractions, namely objects and classes. GiveALittle allows users to be able to create a profile (registration), in which they can use to login, create an item to upload as well as browse through available items posted by others. 
+The logical view consists of the login and registration screens, create an item to upload screen, screen to browse through available items.
 
 (Logical View is represented in UML using class diagrams and state diagrams)
 
@@ -42,7 +42,7 @@ The logical view consists of the login and registration screens, create a listin
 
 The development view is concerned with software administration from the 
 point of view of the programmer. The View focuses on components: modules of classes that represent independent systems or subsystems with the ability to interface with the rest of the system. 
-Swap Shop's components allow for the user to do functionalities included in application such as create a profile (registration), login, create a listing as well as browse through available listings posted by other users. Components such as Items, the Users (Accounts), the database (in which account details includes user's information and all their items/listings) etc. all combined make up for how the system works together in Swap Shop. 
+GiveALittle's components allow for the user to do functionalities included in application such as create a profile (registration), login, create an item to upload as well as browse through available items posted by other users. Components such as Items, the Users (Accounts), the database (in which account details includes user's information and all their items/listings) etc. all combined make up for how the system works together in GiveALittle. 
 
 (Represented in UML using component diagrams)
 
@@ -56,14 +56,12 @@ Swap Shop's components allow for the user to do functionalities included in appl
 
 
 # Process View
-The process view is concerned with the dynamic aspects of the system,explaining the system processes and how they communicate. The View focuses on the runtime behaviour of the system. In the Swap Shop application, the system should:
+The process view is concerned with the dynamic aspects of the system, explaining the system processes and how they communicate. The View focuses on the runtime behaviour of the system. In the GiveALittle website, the system should:
 * allow users to be able to login and create a profile through registration
-* authenticate the user's email
-* allow users to create and upload a listing
-* allow users to browse through and view listings 
-* allow users to trade
+* allow users to create and upload a listing/item
+* allow users to browse through and view listings/item
 
-This is all done in communication with the Firebase database, in which the system updates,retrieves and authenticates information from the database.
+This is all done in communication with the Firebase database, in which the system updates, retrieves and authenticates information from the database.
 
 (Represented in UML using activity diagrams and sequence diagram)
 
@@ -110,8 +108,9 @@ This is all done in communication with the Firebase database, in which the syste
 
 # Physical View
 
-The physical view is concerned with the physical distribution of the system,as well as the physical connections between distributed parts. It depicts the system from a system engineer’s point of view. 
-Swap Shop's physical connections allow for the user to do functionalities included in application such as create a profile (registration), login, create a listing as well as browse through available listings posted by other users. The physical connections include the Swap Shop application itself and the database used to store all relevant information and perform various calculations.
+The physical view is concerned with the physical distribution of the system, as well as the physical connections between distributed parts. It depicts the system from a system engineer’s point of view. 
+GiveALittle's physical connections allow for the user to do functionalities included in application such as create a profile (registration), login, create an item to upload as well as browse through available items posted by others.. The physical connections include the GiveALittle website itself and the database used to store all relevant information and perform various calculations.
+
 
 (Represented in UML using deployment diagrams)
 
@@ -133,7 +132,8 @@ Graphically, a deployment diagram is a collection of vertices and arcs. Deployme
 Scenarios, sometimes known as the use case view, describe the system’s 
 architecture through use cases – the list of steps defining interactions 
 between a role and a system to achieve some goal. 
-In Swap Shop, users are able to create a profile (registration), in which they can use to login, create a listing as well as browse through available listings posted by other users and contact users who have listed an item they wish to swap, via a chat system. 
+In GiveALittle, users are able to create a profile (registration), in which they can use to login, create an item to upload as well as browse through available items posted by others.
+
 
 (Represented in UML using use case diagrams)
 
@@ -145,7 +145,7 @@ In Swap Shop, users are able to create a profile (registration), in which they c
 * Purpose: to demonstrate the different ways that a user might interact with a system; to capture the dynamic aspect of a system. 
 * Used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
 
-![Use Case Diagram](https://user-images.githubusercontent.com/101630176/169707624-e4df71b9-e5bf-4027-800a-1a728cd6dd20.jpg)
+![Use Case Sprint 1 drawio](https://user-images.githubusercontent.com/101630176/188795270-216a2bd8-4e66-44b2-8c24-9c20a21988d8.png)
 
 
 
