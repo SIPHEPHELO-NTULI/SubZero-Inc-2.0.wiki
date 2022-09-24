@@ -144,7 +144,8 @@ In GiveALittle, users are able to create a profile (registration), in which they
 * Purpose: to demonstrate the different ways that a user might interact with a system; to capture the dynamic aspect of a system. 
 * Used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
 
-![Use Case Sprint 1 drawio](https://user-images.githubusercontent.com/101630176/188795270-216a2bd8-4e66-44b2-8c24-9c20a21988d8.png)
+
+![Use Case Sprint 1](https://user-images.githubusercontent.com/101630176/192107372-0a408390-3898-4647-9a94-b623e486fe55.jpg)
 
 
 
