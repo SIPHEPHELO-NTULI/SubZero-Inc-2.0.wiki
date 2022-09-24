@@ -23,7 +23,20 @@ The logical view consists of the login and registration screens, create an item 
 
 **Create Listing**
 
-![Create listing](https://user-images.githubusercontent.com/101630176/188808337-9d6104fd-5493-4c5f-ba91-6b80be234914.png)
+![Create listing](https://user-images.githubusercontent.com/101630176/192108270-f2ac64a1-cc7e-431d-9f9b-65f32ecdb6ca.png)
+
+**View Purchase History**
+
+
+**Rate Item**
+
+
+**Add Item to Cart**
+
+
+**View Item Details**
+
+
 
 ### Class Diagram
 
@@ -51,7 +64,7 @@ GiveALittle's components allow for the user to do functionalities included in ap
 * Describes the organization and wiring of the physical components in a system.
 * Drawn to help model implementation details and double-check that every aspect of the system's required functions is covered by planned development. 
     
-![Component Diagram drawio](https://user-images.githubusercontent.com/101630176/188796732-77ea9e71-8045-4dde-a76a-9c04177071ff.png)
+![Component Diagram drawio (1)](https://user-images.githubusercontent.com/101630176/192108417-977bf7e3-76dd-4a2f-b098-ec3c8e26f5f2.png)
 
 
 
@@ -100,9 +113,16 @@ This is all done in communication with the Firebase database, in which the syste
 
 ![Create Listing drawio](https://user-images.githubusercontent.com/101630176/188817833-55fe8ddf-463d-4dab-b655-31cd010e214c.png)
 
+**View Purchase History**
 
 
+**Rate Item**
 
+
+**Add Item to Cart**
+
+
+**View Item Details**
 
 
 
