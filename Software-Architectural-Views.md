@@ -111,7 +111,8 @@ This is all done in communication with the Firebase database, in which the syste
 
 **Create listing**
 
-![Create Listing drawio](https://user-images.githubusercontent.com/101630176/188817833-55fe8ddf-463d-4dab-b655-31cd010e214c.png)
+![Create Listing drawio (1)](https://user-images.githubusercontent.com/101630176/192110131-d408d8fe-7f73-4397-95be-14512bf7164c.png)
+
 
 **View Purchase History**
 
@@ -121,9 +122,12 @@ This is all done in communication with the Firebase database, in which the syste
 
 **Add Item to Cart**
 
+![Add Item to Cart drawio](https://user-images.githubusercontent.com/101630176/192110115-1108f6ba-769a-4e5a-9f66-3084ccd72d9c.png)
+
 
 **View Item Details**
 
+![View Item Details drawio](https://user-images.githubusercontent.com/101630176/192110114-0a5d0f40-1d98-4232-8754-991ad59f82e0.png)
 
 
 # Physical View
