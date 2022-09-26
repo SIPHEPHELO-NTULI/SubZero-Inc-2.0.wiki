@@ -27,14 +27,12 @@ The logical view consists of the login and registration screens, create an item 
 
 **View Purchase History**
 
-
-**Rate Item**
-
-
-**Add Item to Cart**
+![View History State drawio (1)](https://user-images.githubusercontent.com/101630176/192254555-87eaf451-0b2c-4754-a321-e4ab548a90a7.png)
 
 
 **View Item Details**
+
+![View Item Details drawio (1)](https://user-images.githubusercontent.com/101630176/192254521-caa0f0a2-5992-40da-82cf-af421c3d3d13.png)
 
 
 
@@ -115,6 +113,7 @@ This is all done in communication with the Firebase database, in which the syste
 
 
 **Rate Item**
+
 ![Rate Item drawio](https://user-images.githubusercontent.com/101630176/192252005-042a1357-5da2-480f-acb0-bdabfdf6f1f2.png)
 
 
