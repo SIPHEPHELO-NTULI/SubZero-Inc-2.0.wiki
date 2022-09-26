@@ -114,20 +114,18 @@ This is all done in communication with the Firebase database, in which the syste
 ![Create Listing drawio (1)](https://user-images.githubusercontent.com/101630176/192110131-d408d8fe-7f73-4397-95be-14512bf7164c.png)
 
 
-**View Purchase History**
-
-
 **Rate Item**
+![Rate Item drawio](https://user-images.githubusercontent.com/101630176/192252005-042a1357-5da2-480f-acb0-bdabfdf6f1f2.png)
 
 
 **Add Item to Cart**
 
-![Add Item to Cart drawio](https://user-images.githubusercontent.com/101630176/192110115-1108f6ba-769a-4e5a-9f66-3084ccd72d9c.png)
+![Add Item to Cart drawio](https://user-images.githubusercontent.com/101630176/192250890-8f9d85ed-0eeb-4e9e-adbd-2f0a70a2db1d.png)
 
 
 **View Item Details**
 
-![View Item Details drawio](https://user-images.githubusercontent.com/101630176/192110114-0a5d0f40-1d98-4232-8754-991ad59f82e0.png)
+![View Item Details drawio](https://user-images.githubusercontent.com/101630176/192250957-318d4b64-b569-45b3-9bde-cdd98739d178.png)
 
 
 # Physical View
