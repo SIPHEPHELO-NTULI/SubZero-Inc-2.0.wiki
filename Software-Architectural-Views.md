@@ -34,6 +34,10 @@ The logical view consists of the login and registration screens, create an item 
 
 ![View Item Details drawio (1)](https://user-images.githubusercontent.com/101630176/192254521-caa0f0a2-5992-40da-82cf-af421c3d3d13.png)
 
+**Comment on purchased item**
+
+![Comment State drawio](https://user-images.githubusercontent.com/101630176/195552078-fd1044be-742b-4561-baad-e2fc2de820e4.png)
+
 
 
 ### Class Diagram
@@ -126,6 +130,16 @@ This is all done in communication with the Firebase database, in which the syste
 
 ![View Item Details drawio](https://user-images.githubusercontent.com/101630176/192250957-318d4b64-b569-45b3-9bde-cdd98739d178.png)
 
+**Load Credit**
+
+![Load Credit drawio](https://user-images.githubusercontent.com/101630176/195552304-6cade794-0a86-4297-ba92-9eb9b1327ace.png)
+
+
+**Purchase with Credit**
+
+![Purchase with Credit drawio (1)](https://user-images.githubusercontent.com/101630176/195552290-1592235e-97bf-4bec-86e4-17c07e83a1e8.png)
+
+
 
 # Physical View
 
@@ -166,8 +180,7 @@ In GiveALittle, users are able to create a profile (registration), in which they
 * Used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
 
 
-![Use Case Sprint 1](https://user-images.githubusercontent.com/101630176/192107372-0a408390-3898-4647-9a94-b623e486fe55.jpg)
-
+![Use Case Sprint 1 drawio (1)](https://user-images.githubusercontent.com/101630176/195552127-b557954e-d100-409b-b1db-c98a69dc1135.png)
 
 
 
