@@ -39,6 +39,16 @@ The logical view consists of the login and registration screens, create an item 
 ![Comment State drawio](https://user-images.githubusercontent.com/101630176/195552078-fd1044be-742b-4561-baad-e2fc2de820e4.png)
 
 
+**View Profile**
+
+![View profile State drawio](https://user-images.githubusercontent.com/101630176/198255119-03b19311-8f4a-498e-9108-7e4a7a5d9553.png)
+
+
+**Add address for delivery**
+
+![Add Address drawio](https://user-images.githubusercontent.com/101630176/198255106-bd5cbdb9-1986-4d31-b289-8e526c458cb0.png)
+
+
 
 ### Class Diagram
 
@@ -140,6 +150,21 @@ This is all done in communication with the Firebase database, in which the syste
 ![Purchase with Credit drawio (1)](https://user-images.githubusercontent.com/101630176/195552290-1592235e-97bf-4bec-86e4-17c07e83a1e8.png)
 
 
+**Add to wishlist**
+
+![Add to wishlist seq drawio](https://user-images.githubusercontent.com/101630176/198254670-f117703f-046d-48c0-bf7f-cf3698a62bec.png)
+
+
+**Remove from wishlist**
+
+![Remove from Wishlist drawio](https://user-images.githubusercontent.com/101630176/198254740-6c13d1b3-67c0-4031-b4a5-cf26871996fb.png)
+
+**Create address for address book**
+
+![Add address to address book drawio](https://user-images.githubusercontent.com/101630176/198254844-58033d81-69ec-481d-b023-6d8e3e4cf275.png)
+
+
+
 
 # Physical View
 
@@ -180,8 +205,7 @@ In GiveALittle, users are able to create a profile (registration), in which they
 * Used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
 
 
-![Use Case Sprint 1 drawio (1)](https://user-images.githubusercontent.com/101630176/195552127-b557954e-d100-409b-b1db-c98a69dc1135.png)
-
+![Use Case Sprint 1 drawio (2)](https://user-images.githubusercontent.com/101630176/198254450-378db9d1-7760-4189-a07b-fe08a713139f.png)
 
 
 
