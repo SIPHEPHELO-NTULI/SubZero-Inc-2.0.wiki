@@ -164,6 +164,11 @@ This is all done in communication with the Firebase database, in which the syste
 ![Add address to address book drawio](https://user-images.githubusercontent.com/101630176/198254844-58033d81-69ec-481d-b023-6d8e3e4cf275.png)
 
 
+**Edit Profile**
+
+![Edit Profile drawio](https://user-images.githubusercontent.com/101630176/198258223-83148a8a-f0a2-4a41-a18b-4b8b83b71960.png)
+
+
 
 
 # Physical View
